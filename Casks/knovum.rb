@@ -11,7 +11,7 @@ cask "knovum" do
   homepage "https://github.com/madebyzan/knovum"
 
   livecheck do
-    url :latest_release
+    url "https://github.com/madebyzan/knovum/releases/latest"
     strategy :github_latest
   end
 
