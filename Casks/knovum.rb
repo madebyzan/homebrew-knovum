@@ -7,7 +7,7 @@ cask "knovum" do
 
   url "https://github.com/madebyzan/knovum/releases/download/v#{version}/Knovum_#{version}_#{arch}.dmg"
   name "Knovum"
-  desc "Local-first desktop AI knowledge workspace on an infinite canvas"
+  desc "Local-first desktop workspace for research, learning, and creation"
   homepage "https://github.com/madebyzan/knovum"
 
   livecheck do
