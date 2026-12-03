@@ -1,9 +1,9 @@
 cask "knovum" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.1"
-  sha256 arm:   "af8a541178feb8d46b724499fb05e490ac7700b4ca54bbc79acd9058123a4bca",
-         intel: "9cc197e249983b5da8104b350761b7008d7f1a1410eacb4089334faca29921df"
+  version "0.5.0"
+  sha256 arm:   "efbdb2de6d7a266b44b48ba895eef283bc4c825b43d4a0e5c27edebfc8cb2e07",
+         intel: "1b3df0eca78b7d83dd76e1eda3360672ed54888198fba3ff7baad3d3394ebaf3"
 
   url "https://github.com/madebyzan/knovum/releases/download/v#{version}/Knovum_#{version}_#{arch}.dmg"
   name "Knovum"
