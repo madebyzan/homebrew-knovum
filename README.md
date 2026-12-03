@@ -14,8 +14,7 @@ brew trust --cask madebyzan/knovum/knovum
 That command only records a decision on your own machine; it is not something the tap author can do for
 you.
 
-Knovum is a local-first desktop knowledge workspace (MIT, Tauri 2 + Rust + Vue 3) for macOS 14 or later,
-Apple Silicon and Intel. Windows installers are on the releases page, and there is no Linux build.
+Knovum is a local-first AI knowledge workspace (MIT) for macOS 14 or later, Apple Silicon and Intel. Windows installers are on the releases page, and there is no Linux build.
 
 The cask installs the same DMG the GitHub release publishes. `brew upgrade --cask knovum` follows the
 latest release through `livecheck`.
